@@ -1,10 +1,10 @@
 # Hello-World
 My first repository  
   
-## Table of Contents  
+## **Table of Contents**  
   
-- [PROJECT TITLE](#Project-Title)  
-- [DESCRIPTION](#Description)
+- [*Project Title*](#Project-Title)  
+- [Description](#Description)
 
 ## Project Title  
 
