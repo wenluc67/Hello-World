@@ -34,7 +34,8 @@ unstructured electronic health record (EHR) notes.
 The following visualization compares the classification
 performance of the evaluated models against GPT-3.5.
 
-![Model Performance Comparison](EHR Model Performance.png)
+![Model Performance Comparison](EHR%20Model%20Performance.png)
+
 ## Key Findings
 - GPT-3.5 substantially outperformed the other evaluated models.
 - Language model selection was an important consideration
